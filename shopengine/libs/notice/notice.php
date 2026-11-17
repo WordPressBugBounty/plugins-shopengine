@@ -395,9 +395,27 @@ class Notice
 			return false;
 		}
 
+		// Dismissing an admin notice is an administrative action; gate the
+		// transient/user-meta write behind a capability check.
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( null, 403 );
+		}
+
 		$notice_id    = (isset($_POST['notice_id'])) ? sanitize_text_field(wp_unslash($_POST['notice_id'])) : '';
 		$dismissible  = (isset($_POST['dismissible'])) ? sanitize_text_field(wp_unslash($_POST['dismissible'])) : '';
 		$expired_time = (isset($_POST['expired_time'])) ? sanitize_text_field(wp_unslash($_POST['expired_time'])) : '';
+
+		// Restrict the notice id to ShopEngine's own namespace so the request
+		// cannot target arbitrary transient/option keys.
+		if ( 0 !== strpos( $notice_id, 'shopengine' ) ) {
+			wp_send_json_error( null, 400 );
+		}
+
+		// Force a sane, positive expiry (0 = never expires) from the request.
+		$expired_time = absint( $expired_time );
+		if ( $expired_time <= 0 ) {
+			$expired_time = WEEK_IN_SECONDS;
+		}
 
 		if (!empty($notice_id)) {
 			if ('user' === $dismissible) {

@@ -330,7 +330,12 @@ class ShopEngine_Checkout_Payment extends \ShopEngine\Base\Widget
 			'shopengine_agreement_checkbox_important_note',
 			[
 				'type' => \Elementor\Controls_Manager::RAW_HTML,
-				'raw'             => __('If you do not find the checkbox option please go to <a target="_blank" href="'.esc_url($url).'"> Appearance > Customize > Woocommerce > Checkout </a> and set your terms & condition page', 'shopengine'),
+				'raw'  => sprintf(
+						/* translators: 1: opening anchor tag, 2: closing anchor tag. */
+						__('If you do not find the checkbox option please go to %1$sAppearance > Customize > Woocommerce > Checkout%2$s and set your terms & condition page', 'shopengine'),
+						'<a target="_blank" href="' . esc_url($url) . '">',
+						'</a>'
+					),
 				'content_classes' => 'elementor-panel-alert elementor-panel-alert-info',
 			]
 		);

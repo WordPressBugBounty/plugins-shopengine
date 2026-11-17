@@ -74,7 +74,7 @@ if ($product->is_type('variable')) {
 }
 ?>
 
-<div class="shopengine-product-stock" data-variations='<?php echo wp_json_encode($variation_data); ?>' data-default-stock='<?php echo wp_json_encode($default_stock_data); ?>'>
+<div class="shopengine-product-stock" data-variations='<?php echo esc_attr(wp_json_encode($variation_data)); ?>' data-default-stock='<?php echo esc_attr(wp_json_encode($default_stock_data)); ?>'>
 
 	<?php if($post_type == \ShopEngine\Core\Template_Cpt::TYPE) :
 

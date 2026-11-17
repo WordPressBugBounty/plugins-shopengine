@@ -84,7 +84,7 @@
 
       ?>
 
-      <div class="deal-products" data-deal-data='<?php echo json_encode($deal_data) ?>'>
+      <div class="deal-products" data-deal-data='<?php echo esc_attr(wp_json_encode($deal_data)) ?>'>
          
          <div class="deal-products__top">
             <!-- product image -->
@@ -160,7 +160,7 @@
          <!-- stock and sold line chart -->
          <?php if($settings['shopengine_show_sold_chart'] === 'yes'): ?>
          <div class="deal-products__grap">
-            <canvas class="deal-products__grap--line" height="<?php echo esc_attr($progress_data['prog_line_height'] + 2) ?>" data-settings='<?php echo json_encode($progress_data) ?>'></canvas>
+            <canvas class="deal-products__grap--line" height="<?php echo esc_attr($progress_data['prog_line_height'] + 2) ?>" data-settings='<?php echo esc_attr(wp_json_encode($progress_data)) ?>'></canvas>
             <div class="deal-products__grap__sells">
                <div class="deal-products__grap--available">
                    <span><?php echo esc_html__('Available:', 'shopengine') ?></span>

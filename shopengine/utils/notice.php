@@ -34,6 +34,14 @@ class Notice {
 			wp_send_json_error();
 		}
 
+		// Dismissing an admin notice is an administrative action. The nonce is
+		// printed on every wp-admin page, so a capability check is required to
+		// stop lower-privileged users (e.g. Contributors) from reaching the
+		// transient/user-meta write below.
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error( null, 403 );
+		}
+
 		$id   = ( isset( $_POST['id'] ) ) ? sanitize_key($_POST['id']) : '';
 		$time = ( isset( $_POST['time'] ) ) ? sanitize_text_field(wp_unslash($_POST['time'])) : '';
 		$meta = ( isset( $_POST['meta'] ) ) ? sanitize_key($_POST['meta']) : '';
@@ -41,6 +49,21 @@ class Notice {
 
 		if($is_required == 1){
 			return;
+		}
+
+		// Never let the request choose an arbitrary storage key. ShopEngine's own
+		// notices are always namespaced with this prefix (see self::push()), so
+		// reject anything else to prevent overwriting unrelated transients/meta
+		// such as WooCommerce's wc_attribute_taxonomies.
+		if ( 0 !== strpos( $id, 'shopengine-sites-notice-id-' ) ) {
+			wp_send_json_error( null, 400 );
+		}
+
+		// Force a sane, positive expiry so a notice transient cannot be made
+		// permanent (0 = never expires) from the request.
+		$time = absint( $time );
+		if ( $time <= 0 ) {
+			$time = WEEK_IN_SECONDS;
 		}
 
 		// Valid inputs?

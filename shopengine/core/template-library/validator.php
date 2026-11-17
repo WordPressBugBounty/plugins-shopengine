@@ -61,7 +61,35 @@ class Validator {
 			'package'       => $package,
 			'thumbnail'     => self::library_url( isset( $raw['thumbnail'] ) ? $raw['thumbnail'] : '' ),
 			'demo_url'      => self::demo_url( isset( $raw['live_demo_url'] ) ? $raw['live_demo_url'] : '' ),
-		];
+			'categories'    => self::terms( isset( $raw['categories'] ) ? $raw['categories'] : [] ),		];
+	}
+
+	/**
+	 * Map a remote term map ({ slug: { slug, title } }) to a list of
+	 * { slug, title } pairs for the admin filter.
+	 *
+	 * @param mixed $raw Remote terms.
+	 * @return array
+	 */
+	private static function terms( $raw ) {
+		if ( ! is_array( $raw ) ) {
+			return [];
+		}
+
+		$terms = [];
+		foreach ( array_slice( $raw, 0, 20 ) as $term ) {
+			$slug = is_array( $term ) && isset( $term['slug'] ) && is_string( $term['slug'] ) ? sanitize_key( $term['slug'] ) : '';
+			if ( '' === $slug ) {
+				continue;
+			}
+
+			$terms[ $slug ] = [
+				'slug'  => $slug,
+				'title' => self::text( isset( $term['title'] ) ? $term['title'] : $slug, 60 ),
+			];
+		}
+
+		return array_values( $terms );
 	}
 
 	/**

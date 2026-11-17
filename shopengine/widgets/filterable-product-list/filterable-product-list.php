@@ -2302,7 +2302,7 @@ class ShopEngine_Filterable_Product_List extends \ShopEngine\Base\Widget {
         ];
 
         ?>
-            <div class="shopengine-<?php echo esc_attr($this->get_name()); ?>" data-widget_settings='<?php echo json_encode($is_content); ?>'>
+            <div class="shopengine-<?php echo esc_attr($this->get_name()); ?>" data-widget_settings='<?php echo esc_attr(wp_json_encode($is_content)); ?>'>
                 <?php
                     $tpl = Products::instance()->get_widget_template($this->get_name());
                     include $tpl;

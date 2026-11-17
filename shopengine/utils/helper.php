@@ -423,7 +423,7 @@ class Helper {
 			?>
             <div data-prefix="<?php echo !empty($settings['counter_prefix']) ? esc_attr($settings['counter_prefix']) : ''; ?>"
                  class="product-end-sale-timer <?php echo !empty($settings['counter_position']) ? 'counter-position-' . esc_attr($settings['counter_position']) : ''; ?>"
-                 data-config='<?php echo json_encode($config); ?>'
+                 data-config='<?php echo esc_attr(wp_json_encode($config)); ?>'
                  data-date="<?php echo esc_attr($formatted_date); ?>"></div>
 		<?php
 		endif;

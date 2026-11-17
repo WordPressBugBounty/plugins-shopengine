@@ -48,7 +48,7 @@ class Remote_Api {
 	 * @return array|\WP_Error
 	 */
 	public static function get_listing( $force = false ) {
-		$cache_key = self::CACHE_PREFIX . 'list_' . md5( self::get_api_url() . '|' . Access::get_package() );
+		$cache_key = self::CACHE_PREFIX . 'list_v2_' . md5( self::get_api_url() . '|' . Access::get_package() );
 
 		if ( ! $force ) {
 			$cached = get_transient( $cache_key );

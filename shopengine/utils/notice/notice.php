@@ -425,10 +425,42 @@ class Notice{
         if(empty( $_REQUEST['_wpnonce'] ) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_REQUEST['_wpnonce'])),'wpmet-notices')){
             wp_send_json_error();
         }
-        
+
+        // Dismissing an admin notice is an administrative action. The nonce is
+        // rendered on every wp-admin page, so without a capability check any
+        // logged-in user able to load wp-admin (e.g. a Contributor) could reach
+        // the transient/user-meta write below and overwrite arbitrary keys such
+        // as WooCommerce's wc_attribute_taxonomies, crashing the whole site.
+        if ( ! current_user_can( 'manage_options' ) ) {
+            wp_send_json_error( null, 403 );
+        }
+
 		$notice_id   = ( isset( $_POST['notice_id'] ) ) ? sanitize_text_field(wp_unslash($_POST['notice_id'])) : '';
 		$dismissible = ( isset( $_POST['dismissible'] ) ) ? sanitize_text_field(wp_unslash($_POST['dismissible'])) : '';
 		$expired_time = ( isset( $_POST['expired_time'] ) ) ? sanitize_text_field(wp_unslash($_POST['expired_time'])) : '';
+
+		// Never let the request choose an arbitrary storage key. This is a shared
+		// wpmet library, so restrict the notice id to the known wpmet text-domain
+		// namespaces its callers use. This blocks overwriting unrelated
+		// transients/options while keeping every genuine notice dismissible.
+		$allowed_prefixes = [ 'shopengine', 'shopengine-pro', 'shopengine-gutenberg-addon', 'metform', 'metform-pro', 'elementskit', 'elementskit-lite', 'emailkit', 'emailkit-pro', 'wpmet', 'wpmet-jhanda' ];
+		$notice_prefix_ok = false;
+		foreach ( $allowed_prefixes as $prefix ) {
+			if ( 0 === strpos( $notice_id, $prefix . '-' ) ) {
+				$notice_prefix_ok = true;
+				break;
+			}
+		}
+		if ( ! $notice_prefix_ok ) {
+			wp_send_json_error( null, 400 );
+		}
+
+		// Force a sane, positive expiry so a notice transient cannot be made
+		// permanent (0 = never expires) from the request.
+		$expired_time = absint( $expired_time );
+		if ( $expired_time <= 0 ) {
+			$expired_time = WEEK_IN_SECONDS;
+		}
 
 		if ( ! empty( $notice_id ) ) {
 			if ( 'user' === $dismissible ) {

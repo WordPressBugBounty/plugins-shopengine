@@ -81,7 +81,7 @@ class Api {
 				'editor'      => $item['editor'],
 				'thumbnail'   => $item['thumbnail'],
 				'demo_url'    => $item['demo_url'],
-				'locked'      => Access::LOCK_NONE !== $lock_reason,
+				'categories'  => isset( $item['categories'] ) ? $item['categories'] : [],				'locked'      => Access::LOCK_NONE !== $lock_reason,
 				'lock_reason' => $lock_reason,
 			];
 		}

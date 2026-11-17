@@ -2,9 +2,9 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: ShopEngine 4.9.9\n"
+"Project-Id-Version: ShopEngine 4.9.10\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shopengine\n"
-"POT-Creation-Date: 2026-11-06 06:17:24+00:00\n"
+"POT-Creation-Date: 2026-11-17 07:07:19+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -1019,19 +1019,19 @@ msgstr ""
 msgid "The ShopEngine template library is read-only."
 msgstr ""
 
-#: core/template-library/validator.php:75
+#: core/template-library/validator.php:103
 msgid "The template library returned an invalid template."
 msgstr ""
 
-#: core/template-library/validator.php:88
+#: core/template-library/validator.php:116
 msgid "The selected design does not match this template type or editor."
 msgstr ""
 
-#: core/template-library/validator.php:297
+#: core/template-library/validator.php:325
 msgid "The template contains an unsupported block."
 msgstr ""
 
-#: core/template-library/validator.php:311
+#: core/template-library/validator.php:339
 msgid "The template contains unsafe CSS."
 msgstr ""
 
@@ -1222,8 +1222,8 @@ msgstr ""
 #: widgets/checkout-form-login/checkout-form-login.php:380
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:240
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:408
-#: widgets/checkout-payment/checkout-payment.php:662
-#: widgets/checkout-payment/checkout-payment.php:697
+#: widgets/checkout-payment/checkout-payment.php:667
+#: widgets/checkout-payment/checkout-payment.php:702
 #: widgets/cross-sells/cross-sells.php:468
 #: widgets/cross-sells/cross-sells.php:775
 #: widgets/cross-sells/cross-sells.php:865
@@ -1938,11 +1938,11 @@ msgstr ""
 msgid "Installing..."
 msgstr ""
 
-#: utils/notice.php:192 utils/notice.php:194
+#: utils/notice.php:215 utils/notice.php:217
 msgid "Notification"
 msgstr ""
 
-#: utils/notice.php:194
+#: utils/notice.php:217
 msgid "or"
 msgstr ""
 
@@ -2267,7 +2267,7 @@ msgstr ""
 #: widgets/archive-view-mode/archive-view-mode.php:354
 #: widgets/archive-view-mode/archive-view-mode.php:366
 #: widgets/cart-table/cart-table.php:664
-#: widgets/checkout-payment/checkout-payment.php:492
+#: widgets/checkout-payment/checkout-payment.php:497
 #: widgets/cross-sells/cross-sells.php:50
 #: widgets/cross-sells/cross-sells.php:65
 #: widgets/cross-sells/cross-sells.php:80
@@ -2359,7 +2359,7 @@ msgstr ""
 #: widgets/archive-view-mode/archive-view-mode.php:353
 #: widgets/archive-view-mode/archive-view-mode.php:365
 #: widgets/cart-table/cart-table.php:663
-#: widgets/checkout-payment/checkout-payment.php:491
+#: widgets/checkout-payment/checkout-payment.php:496
 #: widgets/cross-sells/cross-sells.php:49
 #: widgets/cross-sells/cross-sells.php:64
 #: widgets/cross-sells/cross-sells.php:79
@@ -2614,9 +2614,9 @@ msgstr ""
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:753
 #: widgets/checkout-payment/checkout-payment.php:102
 #: widgets/checkout-payment/checkout-payment.php:136
-#: widgets/checkout-payment/checkout-payment.php:394
-#: widgets/checkout-payment/checkout-payment.php:429
-#: widgets/checkout-payment/checkout-payment.php:627
+#: widgets/checkout-payment/checkout-payment.php:399
+#: widgets/checkout-payment/checkout-payment.php:434
+#: widgets/checkout-payment/checkout-payment.php:632
 #: widgets/checkout-review-order/checkout-review-order.php:80
 #: widgets/checkout-review-order/checkout-review-order.php:259
 #: widgets/checkout-review-order/checkout-review-order.php:434
@@ -2718,8 +2718,8 @@ msgstr ""
 #: widgets/checkout-coupon-form/checkout-coupon-form.php:323
 #: widgets/checkout-coupon-form/checkout-coupon-form.php:487
 #: widgets/checkout-payment/checkout-payment.php:110
-#: widgets/checkout-payment/checkout-payment.php:402
-#: widgets/checkout-payment/checkout-payment.php:437
+#: widgets/checkout-payment/checkout-payment.php:407
+#: widgets/checkout-payment/checkout-payment.php:442
 #: widgets/checkout-review-order/checkout-review-order.php:88
 #: widgets/checkout-shipping-methods/checkout-shipping-methods.php:145
 #: widgets/cross-sells/cross-sells.php:517
@@ -2822,7 +2822,7 @@ msgstr ""
 #: widgets/checkout-form-login/checkout-form-login.php:200
 #: widgets/checkout-form-login/checkout-form-login.php:340
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:486
-#: widgets/checkout-payment/checkout-payment.php:655
+#: widgets/checkout-payment/checkout-payment.php:660
 #: widgets/cross-sells/cross-sells.php:1104
 #: widgets/cross-sells/cross-sells.php:1407
 #: widgets/deal-products/deal-products.php:1357
@@ -2942,7 +2942,7 @@ msgstr ""
 #: widgets/cart-totals/cart-totals.php:818
 #: widgets/checkout-coupon-form/checkout-coupon-form.php:541
 #: widgets/checkout-form-login/checkout-form-login.php:373
-#: widgets/checkout-payment/checkout-payment.php:690
+#: widgets/checkout-payment/checkout-payment.php:695
 #: widgets/cross-sells/cross-sells.php:1139
 #: widgets/cross-sells/cross-sells.php:1442
 #: widgets/deal-products/deal-products.php:1392
@@ -2997,7 +2997,7 @@ msgstr ""
 #: widgets/checkout-coupon-form/checkout-coupon-form.php:175
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:542
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:605
-#: widgets/checkout-payment/checkout-payment.php:577
+#: widgets/checkout-payment/checkout-payment.php:582
 #: widgets/cross-sells/cross-sells.php:1172
 #: widgets/cross-sells/cross-sells.php:1474
 #: widgets/deal-products/deal-products.php:332
@@ -3124,7 +3124,7 @@ msgstr ""
 #: widgets/cart-totals/cart-totals.php:329
 #: widgets/checkout-form-billing/checkout-form-billing.php:502
 #: widgets/checkout-payment/checkout-payment.php:219
-#: widgets/checkout-payment/checkout-payment.php:451
+#: widgets/checkout-payment/checkout-payment.php:456
 #: widgets/checkout-shipping-methods/checkout-shipping-methods.php:234
 #: widgets/cross-sells/cross-sells.php:902
 #: widgets/cross-sells/cross-sells.php:1247
@@ -3175,7 +3175,7 @@ msgid "Border (px)"
 msgstr ""
 
 #: widgets/add-to-cart/add-to-cart.php:1268
-#: widgets/checkout-payment/checkout-payment.php:727
+#: widgets/checkout-payment/checkout-payment.php:732
 #: widgets/cross-sells/cross-sells.php:1598
 #: widgets/product-list/product-list.php:1930
 #: widgets/recently-viewed-products/recently-viewed-products.php:1030
@@ -3326,7 +3326,7 @@ msgstr ""
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:521
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:593
 #: widgets/checkout-payment/checkout-payment.php:273
-#: widgets/checkout-payment/checkout-payment.php:550
+#: widgets/checkout-payment/checkout-payment.php:555
 #: widgets/cross-sells/cross-sells.php:1209
 #: widgets/cross-sells/cross-sells.php:1489
 #: widgets/deal-products/deal-products.php:1451
@@ -3375,7 +3375,7 @@ msgstr ""
 #: widgets/archive-view-mode/archive-view-mode.php:1745
 #: widgets/checkout-form-additional/checkout-form-additional.php:342
 #: widgets/checkout-form-login/checkout-form-login.php:426
-#: widgets/checkout-payment/checkout-payment.php:593
+#: widgets/checkout-payment/checkout-payment.php:598
 #: widgets/filter-orderby/filter-orderby.php:160
 #: widgets/filterable-product-list/filterable-product-list.php:1575
 #: widgets/product-category-lists/product-category-lists.php:812
@@ -3409,7 +3409,7 @@ msgstr ""
 #: widgets/checkout-form-login/checkout-form-login.php:303
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:378
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:666
-#: widgets/checkout-payment/checkout-payment.php:528
+#: widgets/checkout-payment/checkout-payment.php:533
 #: widgets/deal-products/deal-products.php:277
 #: widgets/deal-products/deal-products.php:437
 #: widgets/deal-products/deal-products.php:892
@@ -3497,8 +3497,8 @@ msgstr ""
 #: widgets/checkout-form-login/checkout-form-login.php:392
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:507
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:579
-#: widgets/checkout-payment/checkout-payment.php:675
-#: widgets/checkout-payment/checkout-payment.php:710
+#: widgets/checkout-payment/checkout-payment.php:680
+#: widgets/checkout-payment/checkout-payment.php:715
 #: widgets/deal-products/deal-products.php:539
 #: widgets/deal-products/deal-products.php:704
 #: widgets/deal-products/deal-products.php:845
@@ -3672,7 +3672,7 @@ msgstr ""
 #: widgets/checkout-form-billing/checkout-form-billing.php:659
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:527
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:597
-#: widgets/checkout-payment/checkout-payment.php:561
+#: widgets/checkout-payment/checkout-payment.php:566
 #: widgets/deal-products/deal-products.php:311
 #: widgets/deal-products/deal-products.php:871
 #: widgets/product-list/product-list.php:1877
@@ -3921,7 +3921,7 @@ msgstr ""
 #: widgets/checkout-form-additional/checkout-form-additional.php:370
 #: widgets/checkout-form-billing/checkout-form-billing.php:764
 #: widgets/checkout-form-shipping/checkout-form-shipping.php:694
-#: widgets/checkout-payment/checkout-payment.php:755
+#: widgets/checkout-payment/checkout-payment.php:760
 #: widgets/checkout-review-order/checkout-review-order.php:492
 #: widgets/checkout-shipping-methods/checkout-shipping-methods.php:263
 #: widgets/cross-sells/cross-sells.php:1627
@@ -3941,7 +3941,7 @@ msgstr ""
 #: widgets/cart-totals/cart-totals.php:961
 #: widgets/checkout-coupon-form/checkout-coupon-form.php:671
 #: widgets/checkout-form-additional/checkout-form-additional.php:377
-#: widgets/checkout-payment/checkout-payment.php:762
+#: widgets/checkout-payment/checkout-payment.php:767
 #: widgets/checkout-review-order/checkout-review-order.php:500
 #: widgets/checkout-shipping-methods/checkout-shipping-methods.php:270
 #: widgets/cross-sells/cross-sells.php:1635
@@ -3960,7 +3960,7 @@ msgstr ""
 #: widgets/cart-totals/cart-totals.php:962
 #: widgets/checkout-coupon-form/checkout-coupon-form.php:672
 #: widgets/checkout-form-additional/checkout-form-additional.php:378
-#: widgets/checkout-payment/checkout-payment.php:763
+#: widgets/checkout-payment/checkout-payment.php:768
 #: widgets/checkout-review-order/checkout-review-order.php:501
 #: widgets/checkout-shipping-methods/checkout-shipping-methods.php:271
 #: widgets/cross-sells/cross-sells.php:1636
@@ -4270,7 +4270,7 @@ msgstr ""
 #: widgets/archive-products/archive-products.php:1553
 #: widgets/archive-products/archive-products.php:1747
 #: widgets/checkout-form-login/checkout-form-login.php:454
-#: widgets/checkout-payment/checkout-payment.php:645
+#: widgets/checkout-payment/checkout-payment.php:650
 #: widgets/product-category-lists/product-category-lists.php:327
 #: widgets/product-category-lists/product-category-lists.php:410
 #: widgets/product-tabs/product-tabs.php:304
@@ -4385,7 +4385,7 @@ msgid "Margin"
 msgstr ""
 
 #: widgets/archive-products/archive-products.php:1731
-#: widgets/checkout-payment/checkout-payment.php:616
+#: widgets/checkout-payment/checkout-payment.php:621
 #: widgets/product-review/product-review.php:579
 #: widgets/product-tabs/product-tabs.php:1771
 msgid "Button Typography"
@@ -5373,7 +5373,7 @@ msgid "Text"
 msgstr ""
 
 #: widgets/checkout-form-login/checkout-form-login.php:330
-#: widgets/checkout-payment/checkout-payment.php:481
+#: widgets/checkout-payment/checkout-payment.php:486
 #: widgets/product-category-lists/product-category-lists.php:674
 #: widgets/return-to-shop/return-to-shop.php:21
 #: widgets/view-single-product/view-single-product.php:19
@@ -5456,7 +5456,7 @@ msgid "Content Style"
 msgstr ""
 
 #: widgets/checkout-payment/checkout-payment.php:34
-#: widgets/checkout-payment/checkout-payment.php:341
+#: widgets/checkout-payment/checkout-payment.php:346
 #: widgets/checkout-shipping-methods/checkout-shipping-methods.php:111
 msgid "Label Text Color"
 msgstr ""
@@ -5512,28 +5512,35 @@ msgstr ""
 msgid "Agreement Checkbox"
 msgstr ""
 
-#: widgets/checkout-payment/checkout-payment.php:354
+#: widgets/checkout-payment/checkout-payment.php:335
+#. translators: 1: opening anchor tag, 2: closing anchor tag.
+msgid ""
+"If you do not find the checkbox option please go to %1$sAppearance > "
+"Customize > Woocommerce > Checkout%2$s and set your terms & condition page"
+msgstr ""
+
+#: widgets/checkout-payment/checkout-payment.php:359
 msgid "Link Text Color"
 msgstr ""
 
-#: widgets/checkout-payment/checkout-payment.php:367
+#: widgets/checkout-payment/checkout-payment.php:372
 msgid "Checkbox Input Checked Color"
 msgstr ""
 
-#: widgets/checkout-payment/checkout-payment.php:382
+#: widgets/checkout-payment/checkout-payment.php:387
 #: widgets/product-tabs/product-tabs.php:974
 msgid "Label typography"
 msgstr ""
 
-#: widgets/checkout-payment/checkout-payment.php:417
+#: widgets/checkout-payment/checkout-payment.php:422
 msgid "Link typography"
 msgstr ""
 
-#: widgets/checkout-payment/checkout-payment.php:489
+#: widgets/checkout-payment/checkout-payment.php:494
 msgid "Full width button"
 msgstr ""
 
-#: widgets/checkout-payment/checkout-payment.php:501
+#: widgets/checkout-payment/checkout-payment.php:506
 msgid ""
 "Space In-between\n"
 "\t\t\t\t"
