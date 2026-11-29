@@ -3,7 +3,7 @@ Contributors: Roxnor, Ataurr, aion11
 Tags: WooCommerce Builder, WooCommerce addons, Elementor WooCommerce, Cross-sell, Variation Swatches, WooCommerce Checkout, WooCommerce Product
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 4.9.10
+Stable tag: 4.9.11
 Requires PHP: 7.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
@@ -369,6 +369,11 @@ Tutorial videos on the ShopEngine admin pages are embedded from YouTube. They lo
 The ShopEngine admin pages load the Roboto font from Google Fonts. [Terms of Service](https://policies.google.com/terms), [Privacy Policy](https://policies.google.com/privacy).
 
 == Changelog ==
+v4.9.11// 29-11-2026
+Fixed: Stored Cross-Site Scripting (XSS) vulnerability in the Breadcrumbs widget.
+Fixed: Atomic (V4) element styles missing on ShopEngine builder templates.
+Fixed: WPML compatibility issue with product category results in the Advanced Search widget.
+
 v4.9.10// 17-11-2026
 Added: Style filter for ready-made designs in the template library.
 Fixed: Content Injection vulnerability that allowed shortcode execution through product reviews.

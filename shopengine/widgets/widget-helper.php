@@ -239,7 +239,7 @@ class Widget_Helper {
 
 		add_filter('woocommerce_breadcrumb_defaults', function ($param) use ($iconClass) {
 
-			$param['delimiter'] = '<i class="' . $iconClass . '" aria-hidden="true"></i>';
+			$param['delimiter'] = '<i class="' . esc_attr($iconClass) . '" aria-hidden="true"></i>';
 			$param['wrap_before'] = '<nav class="woocommerce-breadcrumb">';
 			$param['wrap_after'] = '</nav>';
 

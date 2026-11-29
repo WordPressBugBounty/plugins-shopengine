@@ -17,6 +17,13 @@ abstract class Base {
 	protected $prod_tpl_id;
 	protected $tpl_loaded = false;
 
+	/**
+	 * Templates announced to Elementor's style pipeline this request, keyed by ID.
+	 *
+	 * @var array
+	 */
+	private static $declared_documents = [];
+
 	abstract protected function template_include_pre_condition(): bool;
 
 	/**
@@ -74,6 +81,16 @@ abstract class Base {
 
 		add_action('wp_enqueue_scripts', [$this, 'enqueue_scripts'], 999);
 
+		if(Helper::is_elementor_active() && !\ShopEngine\Core\Builders\Action::is_edit_with_gutenberg($this->prod_tpl_id)) {
+			/**
+			 * The template must reach Elementor's style pipeline before it runs, so this
+			 * sits just ahead of Elementor's own priority 20 pass. The priority 21 pass is
+			 * the fallback for pages where Elementor never runs that pass at all.
+			 */
+			add_action('wp_enqueue_scripts', [$this, 'declare_template_rendered'], 19);
+			add_action('wp_enqueue_scripts', [__CLASS__, 'maybe_flush_post_styles'], 21);
+		}
+
 	 	add_action('shopengine/templates/elementor/content/before', [$this, 'theme_conflicts_in_widget']);
 	 	add_action('shopengine/builder/gutenberg/before-content', [$this, 'theme_conflicts_in_widget']);
 
@@ -84,6 +101,68 @@ abstract class Base {
 		 */
 		global $is_used_shopengine_template;
 		$is_used_shopengine_template = true;
+	}
+
+	/**
+	 * Announce the builder template to Elementor's style pipeline.
+	 *
+	 * Elementor builds the CSS file holding an Atomic (V4) element's own styles -
+	 * `flex-direction`, `gap`, alignment, typography and the rest - only for documents
+	 * announced through `elementor/post/render`, and it announces just the queried post.
+	 * A ShopEngine template replaces the content of a product, shop, archive, cart,
+	 * checkout or account page, so it was never announced: its `local-{id}-*.css` was
+	 * never generated and every atomic element fell back to its base style. The editor
+	 * looked correct because there the template is the edited document.
+	 *
+	 * Post_CSS (see enqueue_scripts()) does not cover this: it only holds the legacy
+	 * V3 per-element CSS.
+	 *
+	 * @return void
+	 */
+	public function declare_template_rendered() {
+		$elementor = \Elementor\Plugin::$instance;
+
+		if($elementor->editor->is_edit_mode() || $elementor->preview->is_preview_mode()) {
+			return;
+		}
+
+		// Base_Content holds the ID actually rendered (a revision while previewing a change).
+		$document_id = absint(Base_Content::instance()->prod_tpl_id ?: $this->prod_tpl_id);
+
+		if(!$document_id || isset(self::$declared_documents[$document_id])) {
+			return;
+		}
+
+		self::$declared_documents[$document_id] = true;
+
+		do_action('elementor/post/render', $document_id);
+	}
+
+	/**
+	 * Run Elementor's post-styles pass when Elementor itself will not.
+	 *
+	 * `Elementor\Frontend::enqueue_styles()` - the only place that fires
+	 * `elementor/frontend/after_enqueue_post_styles`, and therefore the only place that
+	 * writes the Atomic (V4) style files - is hooked only when the queried post is a
+	 * singular document built with Elementor. A WooCommerce product, the shop page, a
+	 * product archive, cart or checkout usually is not, so a ShopEngine template shown
+	 * there never reaches that pass. Fire it ourselves in that case, once, and only if
+	 * a template was announced.
+	 *
+	 * @return void
+	 */
+	public static function maybe_flush_post_styles() {
+		if(empty(self::$declared_documents) || did_action('elementor/frontend/after_enqueue_post_styles')) {
+			return;
+		}
+
+		$elementor = \Elementor\Plugin::$instance;
+
+		if($elementor->editor->is_edit_mode() || $elementor->preview->is_preview_mode()) {
+			return;
+		}
+
+		do_action('elementor/frontend/after_enqueue_post_styles');
 	}
 
 	public function theme_conflicts_in_widget($template_type = null) {

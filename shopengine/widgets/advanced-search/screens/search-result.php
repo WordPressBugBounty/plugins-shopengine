@@ -4,6 +4,9 @@ if(empty($_GET['nonce']) || !wp_verify_nonce( sanitize_text_field(  wp_unslash( 
     return;
 }
 
+$products   = null;
+$categories = array();
+
 if( !empty($_GET['s'])) {
 
     $product_query = array(
@@ -36,15 +39,26 @@ if( !empty($_GET['s'])) {
 
     $products = new WP_Query($product_query);
 
+    // Use get_terms() instead of a direct SQL query, so multilingual plugins
+    // (e.g. WPML) can filter the categories by the current language.
+    $categories = get_terms(array(
+        'taxonomy'     => 'product_cat',
+        'name__like'   => sanitize_text_field( wp_unslash($_GET['s']) ),
+        'number'       => 5,
+        'hide_empty'   => false,
+        // product_cat is hierarchical, and WP_Term_Query omits the SQL LIMIT
+        // while it has to descend the family tree (it trims to 'number' in PHP
+        // afterwards). This is a flat name search, so opt out and let the
+        // database apply the limit instead of fetching every matching term.
+        'hierarchical' => false,
+    ));
 
-    global $wpdb;
-
-    $categories = $wpdb->get_results($wpdb->prepare("SELECT terms.* from {$wpdb->prefix}terms AS terms INNER JOIN {$wpdb->prefix}term_taxonomy AS term_taxonomy
-    ON terms.term_id = term_taxonomy.term_id WHERE term_taxonomy.taxonomy = 'product_cat'
-    AND terms.name LIKE %s LIMIT 5", '%'. sanitize_text_field( wp_unslash($_GET['s']) ) .'%'));
+    if( is_wp_error($categories) || !is_array($categories) ) {
+        $categories = array();
+    }
 }
 
-if( $products->have_posts() || !empty($categories)): ?>
+if( ( !empty($products) && $products->have_posts() ) || !empty($categories)): ?>
 
 <div class="shopengine-search-product">
 
@@ -69,7 +83,7 @@ if( $products->have_posts() || !empty($categories)): ?>
 
             <div class="shopengine-search-product__item--content">
                 <h4 class="shopengine-search-product__item--title">
-                    <a title="<?php echo esc_html($category->name, 'shopengine');?>" href="<?php echo esc_url($category_url) ?>"> <?php echo esc_html($category->name) ?> </a>
+                    <a title="<?php echo esc_attr($category->name);?>" href="<?php echo esc_url($category_url) ?>"> <?php echo esc_html($category->name) ?> </a>
                 </h4>
             </div>
             
@@ -80,7 +94,7 @@ if( $products->have_posts() || !empty($categories)): ?>
     <?php endforeach;?>
     
     <?php 
-        while ( $products->have_posts() ) : $products->the_post(); 
+        while ( !empty($products) && $products->have_posts() ) : $products->the_post();
         $id         = esc_attr( get_the_ID() );
         $image_url  = get_the_post_thumbnail_url( $id );
         $attachment_id = get_post_thumbnail_id($id);

@@ -10,7 +10,7 @@
 	\ShopEngine\Widgets\Widget_Helper::instance()->wc_template_filter_by_match('woocommerce/global/breadcrumb.php', 'templates/global/breadcrumb.php');
 
 	$args = [
-		'delimiter'   => '<i class="' . $iconClass . '" aria-hidden="true"></i>',
+		'delimiter'   => '<i class="' . esc_attr($iconClass) . '" aria-hidden="true"></i>',
 		'wrap_before' => '<nav class="woocommerce-breadcrumb">',
 		'wrap_after'  => '</nav>',
 	];
