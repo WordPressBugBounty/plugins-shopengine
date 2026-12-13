@@ -2,8 +2,8 @@
 Contributors: Roxnor, Ataurr, aion11
 Tags: WooCommerce Builder, WooCommerce addons, Elementor WooCommerce, Cross-sell, Variation Swatches, WooCommerce Checkout, WooCommerce Product
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 4.9.11
+Tested up to: 7.2
+Stable tag: 4.9.12
 Requires PHP: 7.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
@@ -14,7 +14,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
 [ShopEngine](https://wpmet.com/plugin/shopengine/?utm_source=org&utm_medium=readme) is the most complete WooCommerce Builder for Elementor. The all-in-one Elementor WooCommerce addon that replaces dozens of separate plugins. Build every page of your WooCommerce store: shop page builder, cart page builder, checkout builder, single product builder, and My Account builder, all with drag-and-drop.
 
-Get **70+ WooCommerce widgets, 40+ eCommerce templates, and 20+ WooCommerce addons** including Woo Wishlist, WooCommerce Quick View, Product Comparison, Cross Sell popup, Variation Swatches, Flash Sale Countdown, and Currency Switcher. Everything all in one Woo Builder.
+Get **70+ WooCommerce widgets, 40+ eCommerce templates, & 20+ WooCommerce addons** including Woo Wishlist, WooCommerce Quick View, Product Comparison, Cross Sell popup, Variation Swatches, Flash Sale Countdown, and Currency Switcher. Everything all in one Woo Builder.
 
 This comprehensive WooCommerce page builder also supports the Gutenberg block editor area!
 
@@ -27,7 +27,7 @@ With ShopEngine's Woo Builder, enjoy all the features of a complete WooCommerce 
 ## 100,000+ Stores Built with ShopEngine Elementor WooCommerce Builder
 ShopEngine’s WooCommerce features work smoothly with both Elementor and the WordPress block editor. You can drag and drop widgets, add-ons, and templates to build the store layout you want without any hassle.
 
-It’s one of the most complete WooCommerce builders for Elementor and Gutenberg, giving store creators a flexible and powerful toolkit to design their shops.
+It’s one of the most complete WooCommerce builders for Elementor & Gutenberg, giving store creators a flexible & powerful toolkit to design their shops.
 
 ## 👉 ShopEngine Elementor WooCommerce Builder Features	
 
@@ -37,7 +37,7 @@ It’s one of the most complete WooCommerce builders for Elementor and Gutenberg
 ⭐ **Flash Sale Countdown** to drive urgency for faster sales.
 ⭐ **Product Wishlist** let users save favorites for later.
 ⭐ **Quick Checkout** for instant purchase with one-click checkout.
-⭐ **Cross-sell** WooCommerce popup and **Upsell** for higher AOV.
+⭐ **Cross-sell** WooCommerce popup & **Upsell** for higher AOV.
 ⭐ **Sales Notification** to build trust with live sales information.
 ⭐ **Product Quick View** to show details without page load.
 ⭐ **Partial Payments** to let customers pay in installments.
@@ -45,7 +45,7 @@ It’s one of the most complete WooCommerce builders for Elementor and Gutenberg
 ⭐ **Product Carousel** to show products in an interactive slider.
 ⭐ **Filterable Product List** to sort products with real-time filters.
 
-ShopEngine **overrides default WooCommerce page** designs with custom, **sales-focused** designs and features. 
+ShopEngine **overrides default WooCommerce page** designs with custom, **sales-focused** designs & features. 
 
 ✅ WooCommerce **Shop page** builder.
 ✅ **Shopping Cart** builder.
@@ -62,20 +62,19 @@ This Woo Builder also includes…
 ✔️ Compatible with all popular WordPress themes 
 ✔️ Works with free Elementor - no Elementor Pro required
 ✔️ Gutenberg block editor compatible WooCommerce addon
-✔️ AJAX-based product filter and pagination - no page reload
-✔️ 40+ ready-made eCommerce templates - import in one click
+✔️ AJAX-based product filter & pagination - no page reload
+✔️ 40+ ready-made WooCommerce templates - import in a click
 ✔️ No coding skills required - full drag-and-drop Woo Builder
 ✔️ HPOS (High Performance Order Storage) compatible
 ✔️ WPML & Polylang multilingual ready
-✔️ 24/7 dedicated support team
 
-### 📃 40+ WOOCOMMERCE TEMPLATES – ELEMENTOR ADDONS FOR WOOCOMMERCE AND NO-CODE SHOP PAGE BUILDER SHOPENGINE
+### 📃 40+ WOOCOMMERCE TEMPLATES – ELEMENTOR ADDONS FOR WOOCOMMERCE & NO-CODE SHOP PAGE BUILDER SHOPENGINE
 
 **📃** [Shop Page](https://wpmet.com/plugin/shopengine/templates/shop-page/?utm_source=org&utm_medium=readme): Display products with tons of customizable components of this WooCommerce shop page builder.
 
 **📃** [Single Product Page](https://wpmet.com/plugin/shopengine/templates/single-page/?utm_source=org&utm_medium=readme): Showcase specification of a single WooCommerce product.
 
-**📃** [WooCommerce Cart Page](https://wpmet.com/plugin/shopengine/templates/cart-page/?utm_source=org&utm_medium=readme): Design cart page with cross-sell sections, empty cart, and WooCommerce shopping cart.
+**📃** [WooCommerce Cart Page](https://wpmet.com/plugin/shopengine/templates/cart-page/?utm_source=org&utm_medium=readme): Design cart page with cross-sell sections, empty cart, & WooCommerce shopping cart.
 
 **📃** [Checkout Template](https://wpmet.com/plugin/shopengine/templates/checkout-page/?utm_source=org&utm_medium=readme): Enable smooth payment process with various styles like multistep, banner, and columnized  in WooCommerce checkout page.
 
@@ -99,7 +98,7 @@ This Woo Builder also includes…
 
 ## ✨ Elementor Addons for WooCommerce – Elementor WooCommerce Addons
 
-ShopEngine comes with **20+ WooCommerce addons** to help users build dynamic WooCommerce websites without any hassle.
+ShopEngine comes with **20+ WooCommerce addons** to help users build dynamic WooCommerce websites.
 
 https://youtu.be/QnsmuVmTJww?si=LBNZ1KewYa4777Yr
 
@@ -107,9 +106,9 @@ https://youtu.be/QnsmuVmTJww?si=LBNZ1KewYa4777Yr
 
 https://youtu.be/Fo-z_OxTwM4?si=pSS7dbAVJrBHvpvi
 
-**🔷** [Variation Swatches add-on](https://wpmet.com/plugin/shopengine/modules/variation-swatches/?utm_source=org&utm_medium=readme) lets you interactively display variants of a product by turning the product variation option fields into radio images, labels, and colors.
+**🔷** [Variation Swatches add-on](https://wpmet.com/plugin/shopengine/modules/variation-swatches/?utm_source=org&utm_medium=readme) display variants of a product by turning the product variation option fields into radio images, labels, and colors.
 
-**🔷** ShopEngine’s [WooCommerce product carousel](https://wpmet.com/doc/product-carousel/?utm_source=org&utm_medium=readme) widget lets you showcase your products in a clean, eye-catching Promotional Product Slider. It makes browsing super easy—your customers can simply scroll through multiple products without needing to jump into each product page.
+**🔷** ShopEngine’s [WooCommerce product carousel](https://wpmet.com/doc/product-carousel/?utm_source=org&utm_medium=readme) widget showcases products in a clean, eye-catching Promotional Product Slider.  
 
 https://www.youtube.com/embed/DcaA2rC0Rg0?si=6bj0gEmfRQN0A2qs
 
@@ -129,21 +128,21 @@ https://www.youtube.com/watch?v=yxpYmWo8G4I
 
 https://youtu.be/qvH8Jlc_Oi0?si=3ve45A-S5dxw2cKl
 
-**🔷** [Partial Payment add-on](https://wpmet.com/plugin/shopengine/modules/partial-payment/?utm_source=org&utm_medium=readme)  helps customers with budget issues who can pay on deposit with the partial payment option. So, it ensures your product sales.
+**🔷** [Partial Payment add-on](https://wpmet.com/plugin/shopengine/modules/partial-payment/?utm_source=org&utm_medium=readme) helps customers with budget issues who can pay on deposit with the partial payment option. So, it ensures your product sales.
 
 https://youtu.be/fgQxq6XtA4Q?si=OUz5NwU15qmACTDE
 
-**🔷** By  activating [Pre-order add-on](https://wpmet.com/plugin/shopengine/modules/pre-order/?utm_source=org&utm_medium=readme) , you can add and customize a WooCommerce pre-order option that allows your customers to pre-order the product.
+**🔷** By activating [Pre-order add-on](https://wpmet.com/plugin/shopengine/modules/pre-order/?utm_source=org&utm_medium=readme) , you can add and customize a WooCommerce pre-order option that allows your customers to pre-order the product.
 
 https://youtu.be/aWiIw_D7azY?si=Qv5ZsEvnT3FWavt3
 
 **🔷** [Back Order add-on](https://wpmet.com/plugin/shopengine/modules/backorder/?utm_source=org&utm_medium=readme) lets you add a back-order option to know whether you should restock older products or not.
 
-**🔷** Display sales updates as social proof of your WooCommerce store with [ShopEngine Sales Notification](https://wpmet.com/plugin/shopengine/modules/sales-notification/?utm_source=org&utm_medium=readme) add-on to create a sense of urgency among visitors. You can notify customer's name, address, purchased products, images, and purchase time.
+**🔷** Display live sales updates with [ShopEngine Sales Notification](https://wpmet.com/plugin/shopengine/modules/sales-notification/?utm_source=org&utm_medium=readme) add-on to create a sense of urgency among visitors. Notify customer's name, address, purchased products, images, & purchase time."
 
 https://youtu.be/wIRPDz5c-Kw?si=_fRtUR9DjmhoXcN3
 
-**🔷** ShopEngine Elementor WooCommerce builder provides a [Currency Switcher add-on](https://wpmet.com/plugin/shopengine/modules/currency-switcher/?utm_source=org&utm_medium=readme) to switch currency according to your customers' needs. It helps to show multiple currencies for customers who belong to different countries.
+**🔷** ShopEngine Elementor WooCommerce builder provides a [Currency Switcher add-on](https://wpmet.com/plugin/shopengine/modules/currency-switcher/?utm_source=org&utm_medium=readme) to switch currency according to your customers' needs. Show multiple currencies for customers who belong to different countries.
 
 https://youtu.be/hHoe1WmxyYU?si=KDfm4l5zgkNkyfwv
 
@@ -163,7 +162,7 @@ https://youtu.be/QdIDE9Q8InU?si=4Az0RmZX0RxQKS5y
 
 https://youtu.be/SVRxspCkoiM?si=0QMI76RJBX4HNiPH
 
-**🔷** Use the [Vacation add-on](https://wpmet.com/plugin/shopengine/modules/vacation/?utm_source=org&utm_medium=readme)  to let your visitors know that you are on vacation or holiday leave for a few days with an interactive notice or alert message on your eCommerce website.
+**🔷** Use the [Vacation add-on](https://wpmet.com/plugin/shopengine/modules/vacation/?utm_source=org&utm_medium=readme) to let your visitors know that you are on vacation or holiday leave for a few days with an interactive notice or alert message on your eCommerce website.
 
 **🔷** Give a Shopify-style checkout appearance with the [Multistep Checkout add-on](https://wpmet.com/plugin/shopengine/modules/multistep-checkout/?utm_source=org&utm_medium=readme) to boost the conversion rate. Our WooCommerce Elementor addon will split the checkout process into different parts to make it convenient for users.
 
@@ -183,7 +182,7 @@ https://youtu.be/S0Jx2VbU_gk?si=O15FUjVoeycal6_Q
 
 
 
-###  WooCommerce Cart Page Builder – Redesign Cart Page WooCommerce Shop
+### WooCommerce Cart Page Builder – Redesign Cart Page WooCommerce Shop
 
 Get WooCommerce widgets designed for customizing WooCommerce cart page builder to enhance the default cart page of WooCommerce and reduce the cart abandonment rate.
 
@@ -195,9 +194,9 @@ https://youtu.be/J9SR9EdsEIE?si=mR6yivprmTWjKvwR
 
 Customize the archive page with pagination, archive title, archive products, and archive description of your eCommerce website with ShopEngine WooCommerce builder.
 
-### Customize Your WooCommerce  Checkout Page With ShopEngine
+### Customize Your WooCommerce Checkout Page With ShopEngine
 
-Give your customers the Shopify-style checkout page experience of their life by leveraging the checkout WooCommerce widgets of the ShopEngine Elementor WooCommerce builder.
+Build Shopify-style checkout page experience of their life by leveraging the checkout WooCommerce widgets of the ShopEngine Elementor WooCommerce builder.
 
 https://youtu.be/4J8_kVNDi50?si=QAOD2GPtKVWuzKd3
 
@@ -207,7 +206,7 @@ Now, tweaking the order page is just dragging widgets like Order Details and Ord
 
 ### Create Shopper Account Pages with ShopEngine Elementor WooCommerce Builder
 
-Have a customized WooCommerce account dashboard that syncs with your brand style and important information with ShopEngine WooCommerce Account page widgets.
+Customize WooCommerce account dashboard that syncs with your brand style and important information with ShopEngine WooCommerce Account page widgets.
 
 https://youtu.be/rjzLsDAVLOo?si=_8Rhsbi7U1pvYZ83
 
@@ -215,7 +214,7 @@ Also, give them a scope to register and log out of their accounts.
 
 ### General ShopEngine Woocommerce Widgets for Shop Page and Posts
 
-WooCommerce shop page design impacts your eCommerce revenue. ShopEngine has been developing magical widgets to support an SEO-optimized, responsive, and fast-loading shop page. 
+WooCommerce shop page design impacts your eCommerce revenue. ShopEngine has widgets to support an SEO-optimized, responsive, & fast-loading shop page. 
  
 https://youtu.be/SVccRBK4XqQ?si=qAxam5ZhZXhHGJ-Z
 
@@ -232,7 +231,7 @@ https://youtu.be/SVccRBK4XqQ?si=qAxam5ZhZXhHGJ-Z
 👉 WooCommerce Cross-Sell Widget
 👉 Return to WooCommerce Shop Widget
 👉 WooCommerce Empty Cart Message Widget
-👉 Archive Description WooCommerce  Widget 
+👉 Archive Description WooCommerce Widget 
 👉 Archive Products WooCommerce Widget
 👉 WooCommerce Archive Result Count Widget
 👉 Product per Page Widget 
@@ -242,12 +241,12 @@ https://youtu.be/SVccRBK4XqQ?si=qAxam5ZhZXhHGJ-Z
 👉 WooCommerce Checkout Payment Widget
 👉 WooCommerce Order Review Widget
 👉 WooCommerce Checkout Form - Additional Widget
-👉 Checkout Form -  WooCommerce Coupon Widget
+👉 Checkout Form - WooCommerce Coupon Widget
 👉 WooCommerce Checkout Form - Billing Widget
-👉 Checkout Form -  WooCommerce Login Widget
+👉 Checkout Form - WooCommerce Login Widget
 👉 WooCommerce Checkout Form - Shipping Widget
 👉 WooCommerce Checkout Shipping Methods Widget
-👉 WooCommerce  Advanced Search Widget
+👉 WooCommerce Advanced Search Widget
 👉 Deal Products WooCommerce Widget
 👉 WooCommerce Filterable Product List Widget
 👉 WooCommerce Product Category List Widget
@@ -286,8 +285,6 @@ https://youtu.be/SVccRBK4XqQ?si=qAxam5ZhZXhHGJ-Z
 ➡️ **WooCommerce Advanced Coupon Widget** – Create location-based coupon codes
 ➡️ **WooCommerce Website Vacation Widget** – Display vacation or holiday notices
 ➡️ **Product Size Charts Widget** – Show product size measurement charts
-➡️ **Product Filters Widget** – Advanced AJAX product filtering options
-➡️ **Checkout Order Pay Widget** – Complete payment for existing orders
 ➡️ **Reset Password Form Widget** – Reset forgotten password securely
 ➡️ **Create New Password Form Widget** – Set new password after reset
 ➡️ **Shipping Address Widget** – Display and edit shipping address
@@ -311,12 +308,8 @@ ShopEngine is a WooCommerce addon for Elementor by **Wpmet, trusted by 1,000,000
 Learn [How to Install and Use ShopEngine](https://wpmet.com/doc/getting-started-with-shopengine-installation/?utm_source=org&utm_medium=readme)
 ### » HELP US GROW OUR SOCIAL MEDIA PRESENCE
 
-  🙋🏼‍♂️ Join Our [Facebook Community](https://www.facebook.com/groups/wpmet/)
-  👍 Like our [Facebook Page](https://www.facebook.com/wpmetcom)
-🌐 Follow us on  [X (Twitter)](https://x.com/wpmetcom)
-🌐 Follow us on [Instagram](https://www.instagram.com/wpmetcom?igsh=MXBueWl2aGg1M2dmbQ==)
-🌐 Connect on [LinkedIn](https://www.linkedin.com/company/wpmet/)
-👉 Rate us on [WordPress](https://wordpress.org/support/plugin/shopengine/reviews/#new-post)
+\👉 Join our [Facebook Community](https://www.facebook.com/groups/wpmet/) | Follow on [X](https://x.com/wpmetcom) | [Instagram](https://www.instagram.com/wpmetcom?igsh=MXBueWl2aGg1M2dmbQ==) | [LinkedIn](https://www.linkedin.com/company/wpmet/)
+\⭐ [Rate ShopEngine on WordPress](https://wordpress.org/support/plugin/shopengine/reviews/#new-post)
 
 ### ☂️ OUR OTHER PLUGINS
 
@@ -326,13 +319,11 @@ Learn [How to Install and Use ShopEngine](https://wpmet.com/doc/getting-started-
 🔗 [Wp Social](https://wpmet.com/plugin/wp-social/?utm_source=org&utm_medium=readme) 
 🔗 [GutenKit](https://wpmet.com/plugin/gutenkit/?utm_source=org&utm_medium=readme)
 🔗 [TableKit](https://wordpress.org/plugins/table-builder-block/?utm_source=org&utm_medium=readme)
-🔗 RoxSlider 
 🔗 [PopupKit](https://wpmet.com/plugin/popupkit/?utm_source=org&utm_medium=readme)
-🔗 [Wp FundEngine](https://products.wpmet.com/crowdfunding/?utm_source=org&utm_medium=readme)  
 🔗 [Wp Ultimate Review](https://products.wpmet.com/review/?utm_source=org&utm_medium=readme)
 🔗 [EmailKit](https://wordpress.org/plugins/emailkit/?utm_source=org&utm_medium=readme) 
 
-**Visit**  [wpmet](https://wpmet.com/)  to learn more about how to get the best out of WordPress using our plugins. 
+**Visit** [wpmet](https://wpmet.com/)  to learn more about our plugins. 
 **Check out** [Tutorials, Tips & Tricks](https://wpmet.com/blog?utm_source=org&utm_medium=readme)!
 
 == External services ==
@@ -340,35 +331,41 @@ Learn [How to Install and Use ShopEngine](https://wpmet.com/doc/getting-started-
 ShopEngine connects to the external services listed below. None of them is required to build and display your WooCommerce templates.
 
 = Wpmet template library =
-Used to list and import ready-made template designs. A request is sent to api.wpmet.com when an administrator opens the template creation panel, refreshes the library, or imports a design. It sends the ID of the requested design and whether the site runs the free or the Pro package. If ShopEngine Pro is active, its licence key and your site URL are sent as well.
+Template designs are fetched from api.wpmet.com when you open the template panel, refresh, or import. Sends the design ID and package type. With ShopEngine Pro, licence key and site URL are also sent.
 
 = Wpmet notices and stories (optional, off by default) =
-If you tick "Show update & fix related important messages, essential tutorials and promotional images on WP Dashboard" on the ShopEngine Get Help page, or tick the data-sharing box (or click "Agree & Next") in the setup wizard, the plugin fetches notices and stories from api.wpmet.com every 6 hours while you use the WordPress admin, and loads the images they contain from Wpmet servers. No site data is sent.
+If you opt in via the Get Help page or setup wizard, the plugin fetches notices and images from api.wpmet.com every 6 hours in the admin. No site data is sent.
 
 = Wpmet newsletter (optional) =
-If you enter your email address in the setup wizard, or confirm the newsletter notice, that email address is sent to api.wpmet.com to subscribe you to the Wpmet newsletter.
+Your email is sent to api.wpmet.com if you enter it in the setup wizard or confirm the newsletter notice.
 
 = Wpmet diagnostic data (optional, off by default) =
-If you tick "Share non-sensitive diagnostic data about plugin usage, and show update & fix messages, tutorials and promotional images on my WP Dashboard" (or click "Agree & Next") in the setup wizard, the plugin sends the following to account.wpmet.com once, when you finish the wizard: your site URL, the number of users, the names and versions of installed plugins and themes, PHP version, database client version, web server software, PHP memory limit and maximum execution time, and the site language.
+If you opt in during the setup wizard, non-sensitive site info (URL, user count, plugin/theme versions, PHP/server details, language) is sent once to account.wpmet.com.
 
 = Wpmet deactivation feedback (optional) =
-If you click "Submit & Deactivate" in the feedback form shown when you deactivate ShopEngine, the following is sent to api.wpmet.com: the reason you selected, your message, the plugin version, your site URL, the email address you gave in the setup wizard (if any), your WordPress, PHP and Elementor versions, whether the site is a multisite, your package type and the number of days the plugin was active. The form says this above its buttons. Choosing "Skip & Deactivate" sends nothing.
+If you submit the deactivation feedback form, your selected reason, message, and basic site info are sent to api.wpmet.com. Choosing "Skip & Deactivate" sends nothing.
 
 = ShopEngine Pro licence and updates =
-Only if you install ShopEngine Pro: when you activate its licence, the licence key is sent to api.wpmet.com, and the licence key and your site URL are sent to account.wpmet.com to check for ShopEngine Pro updates.
+Only with ShopEngine Pro: licence key and site URL are sent to api.wpmet.com and account.wpmet.com for activation and update checks.
 
 The services above are provided by Wpmet: [Terms and Conditions](https://wpmet.com/terms-and-conditions/), [Privacy Policy](https://wpmet.com/privacy-policy/).
 
 = QR Server API =
-The QR Code widget shows an image generated by the QR Server API (api.qrserver.com, operated by goqr.me). Each time a page containing this widget is viewed, the visitor's browser requests the image, which sends the product URL encoded in the QR code to that service. The service is used only if you add the QR Code widget to a template. [Terms of Service](https://goqr.me/legal/tos-api.html), [Privacy Policy](https://goqr.me/privacy-safety-security/).
+The QR Code widget loads images from api.qrserver.com (goqr.me), sending the encoded product URL. Used only if you add the QR Code widget. [Terms of Service](https://goqr.me/legal/tos-api.html), [Privacy Policy](https://goqr.me/privacy-safety-security/).
 
 = YouTube =
-Tutorial videos on the ShopEngine admin pages are embedded from YouTube. They load when you open the Get Help page or play a tutorial video. [Terms of Service](https://www.youtube.com/t/terms), [Privacy Policy](https://policies.google.com/privacy).
+Tutorial videos are embedded from YouTube and load when played. [Terms of Service](https://www.youtube.com/t/terms), [Privacy Policy](https://policies.google.com/privacy).
 
 = Google Fonts =
-The ShopEngine admin pages load the Roboto font from Google Fonts. [Terms of Service](https://policies.google.com/terms), [Privacy Policy](https://policies.google.com/privacy).
+Admin pages load the Roboto font from Google Fonts. [Terms of Service](https://policies.google.com/terms), [Privacy Policy](https://policies.google.com/privacy).
+
 
 == Changelog ==
+v4.9.12// 09-13-2026
+Fixed: Shortcode execution through product reviews on product pages built with Elementor.
+Fixed: Unauthenticated shortcode execution through checkout widgets on directly viewed builder-template permalinks.
+Fixed: Product Images widget stock status handler security issue.
+
 v4.9.11// 29-11-2026
 Fixed: Stored Cross-Site Scripting (XSS) vulnerability in the Breadcrumbs widget.
 Fixed: Atomic (V4) element styles missing on ShopEngine builder templates.
@@ -1120,13 +1117,13 @@ For further details check out the following [documentation](https://wpmet.com/do
 == Frequently Asked Questions ==
 
 = Where can I find the ShopEngine documentation? =
-You can find all documentation of ShoEngine’s installation, activation, widgets, WooCommerce addons, and templates in the [documentation](https://wpmet.com/doc/shopengine/) section.
+You can find all documentation of ShopEngine’s installation, activation, widgets, WooCommerce addons, and templates in the [documentation](https://wpmet.com/doc/shopengine/) section.
 
 = What are the Required Plugins to Use ShopEngine? =
 ShopEngine requires 2 plugins: Elementor and WooCommerce.
 
 = Does ShopEngine WooCommerce Builder require Elementor Pro? =
-No, ShopEngine WooCommerce Builder doesn’t require Elementor Pro. You can use all features of ShopEngine Woo bulder with Elemntor free version.
+No, ShopEngine WooCommerce Builder doesn’t require Elementor Pro. You can use all features of ShopEngine Woo builder with Elemntor free version.
 
 = Can I use ShopEngine for Free? =
 Yes. ShopEngine free Woo Builder offers 70+ WooCommerce widgets, 20+ WooCommerce addons, and 40+ WooCommerce templates – shop page builder, WooCommerce cart page builder, checkout, and single product page layouts are all included.
@@ -1144,15 +1141,13 @@ ShopEngine WooCommerce builder’s automatic system will send you notifications 
 Of course, it’s possible to upgrade the license of ShopEngine(Elementor WooCommerce builder). You can upgrade the license of ShopEngine from a superior one. You need to pay the additional charge for the upgraded package.
 
 = Can I create my own template with ShopEngine? =
-Yes, you can create your own template with ShopEngine. ShopEgnie offers 2 options(blank template, template library) to create a template and use it for your WooCommerce website.
-You can create a custom template by using the black template, then drag-and-drop the necessary widgets of ShopEngine(Woo builder).
-You can choose a template from ShopEngine’s template library to save you time and effort.
+Yes. ShopEngine offers 2 options: start from a blank template and drag-and-drop widgets, or choose a ready-made template from the library.
 
 = Is there a support center of ShopEngine to guide me when needed? =
 Yes, ShopEngine (Elementor WooCommerce Builder) has a 24/7 dedicated support team to help users with any issues or answer their queries.
 
 = Can I request new features for ShopEngine? =
-Yes, of course. You can request a new feature of ShopEngien through the [roadmap section](https://wpmet.com/plugin/shopengine/roadmaps/). You can submit your ideas in the “Ideas” section. You can also vote and comment on other feature requests. Our R&D team checks the feature requests regularly and updates the ShopEngine plugin gradually.
+Yes, of course. You can request of ShopEngine through the [roadmap section](https://wpmet.com/plugin/shopengine/roadmaps/). You can submit your ideas in the “Ideas” section.  
 
 = How long do I get support & updates? =
 You will get support and updates of ShopEngine Elementor WooCommerce Builder for the next 1 year after purchasing the annual license packages. For lifetime deals, you will get lifetime reliable support and updates regularly.

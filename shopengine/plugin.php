@@ -198,6 +198,18 @@ final class Plugin {
         $filter_string .= (!class_exists('\MetForm\Plugin') ? '' : ',metform');
         $filter_string .= (!class_exists('\MetForm_Pro\Plugin') ? '' : ',metform-pro');
 		
+		/**
+		 * Neutralise shortcode brackets in user generated comment/review text.
+		 *
+		 * Registered here, at plugin init, rather than from the widgets that
+		 * render reviews: on an Elementor built product page the theme's own
+		 * WooCommerce tabs can render the reviews list BEFORE any ShopEngine
+		 * widget has run, so a guard added at widget render time arrives too
+		 * late for that earlier copy. Hooking once at init covers every
+		 * renderer on the page regardless of order.
+		 */
+		\ShopEngine\Widgets\Widget_Helper::instance()->comment_shortcode_guard();
+
 		#Registering new post-type & etc
 		Base::instance()->init();
 		

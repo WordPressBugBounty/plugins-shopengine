@@ -2,9 +2,9 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: ShopEngine 4.9.11\n"
+"Project-Id-Version: ShopEngine 4.9.12\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shopengine\n"
-"POT-Creation-Date: 2026-11-29 08:52:26+00:00\n"
+"POT-Creation-Date: 2026-12-13 09:46:17+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -845,119 +845,119 @@ msgstr ""
 msgid "Install Now"
 msgstr ""
 
-#: core/template-cpt.php:30 core/template-cpt.php:31 core/template-cpt.php:77
+#: core/template-cpt.php:89 core/template-cpt.php:90 core/template-cpt.php:136
 msgid "Builder Templates"
 msgstr ""
 
-#: core/template-cpt.php:42 core/template-cpt.php:43
+#: core/template-cpt.php:101 core/template-cpt.php:102
 msgid "Builder Template"
 msgstr ""
 
-#: core/template-cpt.php:44
+#: core/template-cpt.php:103
 msgid "Template Archives"
 msgstr ""
 
-#: core/template-cpt.php:45
+#: core/template-cpt.php:104
 msgid "Template Attributes"
 msgstr ""
 
-#: core/template-cpt.php:46
+#: core/template-cpt.php:105
 msgid "Parent Item:"
 msgstr ""
 
-#: core/template-cpt.php:47
+#: core/template-cpt.php:106
 msgid "Templates"
 msgstr ""
 
-#: core/template-cpt.php:48
+#: core/template-cpt.php:107
 msgid "Add New Template"
 msgstr ""
 
-#: core/template-cpt.php:49 modules/swatches/admin-product.php:144
+#: core/template-cpt.php:108 modules/swatches/admin-product.php:144
 msgid "Add New"
 msgstr ""
 
-#: core/template-cpt.php:50
+#: core/template-cpt.php:109
 msgid "New Template"
 msgstr ""
 
-#: core/template-cpt.php:51
+#: core/template-cpt.php:110
 msgid "Edit Template"
 msgstr ""
 
-#: core/template-cpt.php:52
+#: core/template-cpt.php:111
 msgid "Update Template"
 msgstr ""
 
-#: core/template-cpt.php:53
+#: core/template-cpt.php:112
 msgid "View Template"
 msgstr ""
 
-#: core/template-cpt.php:54
+#: core/template-cpt.php:113
 msgid "View Templates"
 msgstr ""
 
-#: core/template-cpt.php:55
+#: core/template-cpt.php:114
 msgid "Search Templates"
 msgstr ""
 
-#: core/template-cpt.php:56
+#: core/template-cpt.php:115
 msgid "Not found"
 msgstr ""
 
-#: core/template-cpt.php:57
+#: core/template-cpt.php:116
 msgid "Not found in Trash"
 msgstr ""
 
-#: core/template-cpt.php:58
+#: core/template-cpt.php:117
 msgid "Featured Image"
 msgstr ""
 
-#: core/template-cpt.php:59
+#: core/template-cpt.php:118
 msgid "Set featured image"
 msgstr ""
 
-#: core/template-cpt.php:60
+#: core/template-cpt.php:119
 msgid "Remove featured image"
 msgstr ""
 
-#: core/template-cpt.php:61
+#: core/template-cpt.php:120
 msgid "Use as featured image"
 msgstr ""
 
-#: core/template-cpt.php:62
+#: core/template-cpt.php:121
 msgid "Insert into Template"
 msgstr ""
 
-#: core/template-cpt.php:63
+#: core/template-cpt.php:122
 msgid "Uploaded to this Template"
 msgstr ""
 
-#: core/template-cpt.php:64
+#: core/template-cpt.php:123
 msgid "Templates list"
 msgstr ""
 
-#: core/template-cpt.php:65
+#: core/template-cpt.php:124
 msgid "Templates list navigation"
 msgstr ""
 
-#: core/template-cpt.php:66
+#: core/template-cpt.php:125
 msgid "Filter from list"
 msgstr ""
 
-#: core/template-cpt.php:78
+#: core/template-cpt.php:137
 msgid "ShopEngine Builder Template"
 msgstr ""
 
-#: core/template-cpt.php:105
+#: core/template-cpt.php:164
 msgid "Edit With Gutenberg"
 msgstr ""
 
-#: core/template-cpt.php:110
+#: core/template-cpt.php:169
 msgid "Edit with Gutenberg"
 msgstr ""
 
-#: core/template-cpt.php:118
+#: core/template-cpt.php:177
 msgid "Edit"
 msgstr ""
 
@@ -1466,175 +1466,175 @@ msgstr ""
 msgid "Go Pro"
 msgstr ""
 
-#: plugin.php:244 utils/plugins/plugins.php:64
+#: plugin.php:256 utils/plugins/plugins.php:64
 msgid "Our Plugins"
 msgstr ""
 
-#: plugin.php:245
+#: plugin.php:257
 msgid "Get More out of Your WooCommerce Website!"
 msgstr ""
 
-#: plugin.php:246
+#: plugin.php:258
 msgid ""
 "Install other plugins from us and take your WooCommerce site to the next "
 "level for absolutely free!"
 msgstr ""
 
-#: plugin.php:251
+#: plugin.php:263
 msgid "ElementsKit"
 msgstr ""
 
-#: plugin.php:254
+#: plugin.php:266
 msgid ""
 "All-in-one Elementor addon trusted by 1 Million+ users, makes your website "
 "builder process easier with ultimate freedom."
 msgstr ""
 
-#: plugin.php:258
+#: plugin.php:270
 msgid "GutenKit"
 msgstr ""
 
-#: plugin.php:261
+#: plugin.php:273
 msgid ""
 "Gutenberg blocks, patterns, and templates that extend the page-building "
 "experience using the WordPress block editor."
 msgstr ""
 
-#: plugin.php:265
+#: plugin.php:277
 msgid "Rox Dynamic CPT Fields"
 msgstr ""
 
-#: plugin.php:268
+#: plugin.php:280
 msgid ""
 "Build custom post types, fields, taxonomies, and dynamic frontend layouts "
 "for WordPress, with zero coding and full AI-generated schema."
 msgstr ""
 
-#: plugin.php:272
+#: plugin.php:284
 msgid "Rox Appointment Booking"
 msgstr ""
 
-#: plugin.php:275
+#: plugin.php:287
 msgid ""
 "Manage bookings, agents, payments, and calendars from one dashboard! A "
 "complete appointment and scheduling solution for WordPress."
 msgstr ""
 
-#: plugin.php:279
+#: plugin.php:291
 msgid "MetForm"
 msgstr ""
 
-#: plugin.php:282
+#: plugin.php:294
 msgid ""
 "Drag & drop form builder for Elementor to create contact forms, multi-step "
 "forms, and more — smoother, faster, and better!"
 msgstr ""
 
-#: plugin.php:286
+#: plugin.php:298
 msgid "PopupKit"
 msgstr ""
 
-#: plugin.php:289
+#: plugin.php:301
 msgid "Design popups that convert, right in your WordPress dashboard."
 msgstr ""
 
-#: plugin.php:293
+#: plugin.php:305
 msgid "TableKit"
 msgstr ""
 
-#: plugin.php:296
+#: plugin.php:308
 msgid ""
 "Fully Customizable. Multi-Media Integration. Synch Any Data Files. All "
 "Within Block Editor."
 msgstr ""
 
-#: plugin.php:300
+#: plugin.php:312
 msgid "GetGenie"
 msgstr ""
 
-#: plugin.php:303
+#: plugin.php:315
 msgid ""
 "Your personal AI assistant for content and SEO. Write content that ranks on "
 "Google with NLP keywords and SERP analysis data."
 msgstr ""
 
-#: plugin.php:307
+#: plugin.php:319
 msgid "EmailKit"
 msgstr ""
 
-#: plugin.php:310
+#: plugin.php:322
 msgid ""
 "Advanced email customizer for WooCommerce and WordPress. Build, customize, "
 "and send emails from WordPress to boost your sales!"
 msgstr ""
 
-#: plugin.php:314
+#: plugin.php:326
 msgid "WP Social"
 msgstr ""
 
-#: plugin.php:317
+#: plugin.php:329
 msgid ""
 "Add social share, login, and engagement counter — unified solution for all "
 "social media with tons of different styles for your website."
 msgstr ""
 
-#: plugin.php:321
+#: plugin.php:333
 msgid "Blocks for ShopEngine"
 msgstr ""
 
-#: plugin.php:324
+#: plugin.php:336
 msgid ""
 "All in one WooCommerce solution for Gutenberg! Build your WooCommerce pages "
 "in a block editor with full customization."
 msgstr ""
 
-#: plugin.php:523
+#: plugin.php:535
 msgid "Activate WooCommerce"
 msgstr ""
 
-#: plugin.php:528
+#: plugin.php:540
 msgid "Install WooCommerce"
 msgstr ""
 
-#: plugin.php:539
+#: plugin.php:551
 msgid "ShopEngine requires woocommerce Plugin, which is currently NOT RUNNING."
 msgstr ""
 
-#: plugin.php:553
+#: plugin.php:565
 msgid "Activate Elementor"
 msgstr ""
 
-#: plugin.php:558
+#: plugin.php:570
 msgid "Install Elementor"
 msgstr ""
 
-#: plugin.php:564
+#: plugin.php:576
 msgid "Activate Blocks for ShopEngine"
 msgstr ""
 
-#: plugin.php:569
+#: plugin.php:581
 msgid "Install Blocks for ShopEngine"
 msgstr ""
 
-#: plugin.php:581
+#: plugin.php:593
 msgid ""
 "To use ShopEngine, install Elementor (For the Elementor Builder) OR Blocks "
 "for ShopEngine (For Gutenberg Builder)."
 msgstr ""
 
-#: plugin.php:593
+#: plugin.php:605
 msgid "Update Elementor"
 msgstr ""
 
-#: plugin.php:602
+#: plugin.php:614
 msgid "ShopEngine requires Elementor version %1$s+, which is currently NOT RUNNING."
 msgstr ""
 
-#: plugin.php:614
+#: plugin.php:626
 msgid "Go to Plugins"
 msgstr ""
 
-#: plugin.php:623
+#: plugin.php:635
 msgid ""
 "Your ShopEngine Pro version does not work with this version of ShopEngine, "
 "so some Pro features are unavailable. Please update ShopEngine Pro to the "
@@ -7541,12 +7541,12 @@ msgstr ""
 msgid "https://wpmet.com"
 msgstr ""
 
-#: core/template-cpt.php:40
+#: core/template-cpt.php:99
 msgctxt "Post Type General Name"
 msgid "Builder Templates"
 msgstr ""
 
-#: core/template-cpt.php:41
+#: core/template-cpt.php:100
 msgctxt "Post Type Singular Name"
 msgid "Builder Template"
 msgstr ""

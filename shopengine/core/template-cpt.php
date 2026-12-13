@@ -21,6 +21,65 @@ class Template_Cpt {
 		add_action('admin_menu', [$this, 'cpt_menu'], 99);
 
 		add_filter('post_row_actions', [$this, 'filter_post_row_actions'], 20, 2);
+
+		add_action('template_redirect', [$this, 'block_unauthorized_singular_view']);
+	}
+
+	/**
+	 * Block direct front-end views of a builder-template permalink for anyone
+	 * who cannot edit that template.
+	 *
+	 * Builder templates are never a standalone destination: their content is
+	 * injected into the real WooCommerce pages (shop, cart, checkout, product,
+	 * archive, account) by the page-template classes in core/page-templates,
+	 * and only there does ShopEngine attach its priority-99 the_content swap
+	 * (see core/page-templates/hooks/base-content.php) that neutralises the core
+	 * do_shortcode() re-scan.
+	 *
+	 * On a direct /shopengine-template/<slug>/ request no page-template class
+	 * claims the view, so that neutralisation is never attached: Elementor
+	 * renders the template on the_content at priority 9 and core do_shortcode
+	 * re-scans the rendered markup at priority 11. Any request value a checkout
+	 * widget reflects (for example the order-notes, billing_*, account_* or
+	 * shipping_* fields pre-filled from $_POST via WC_Checkout::get_value())
+	 * therefore reaches that re-scan with its shortcode brackets intact, letting
+	 * an unauthenticated visitor execute arbitrary registered shortcodes
+	 * server-side. Refusing the standalone view removes that render entirely.
+	 *
+	 * The editor and the signed preview flows are preserved: Elementor's own
+	 * edit/preview request runs as the logged-in author, who can edit the
+	 * template, so the edit-capability check below allows it along with any
+	 * other user permitted to edit the requested template.
+	 *
+	 * @return void
+	 */
+	public function block_unauthorized_singular_view() {
+
+		if(is_admin() || !is_singular(self::TYPE)) {
+			return;
+		}
+
+		$post_id = get_queried_object_id();
+
+		// Allow any user permitted to edit this specific template to view it.
+		// Elementor's editor and live-preview requests run as that logged-in
+		// user, so this also covers the builder's own preview flow.
+		if($post_id && current_user_can('edit_post', $post_id)) {
+			return;
+		}
+
+		global $wp_query;
+		$wp_query->set_404();
+		status_header(404);
+		nocache_headers();
+
+		$template = get_404_template();
+
+		if($template) {
+			include $template;
+		}
+
+		exit;
 	}
 
 	public function cpt_menu() {
